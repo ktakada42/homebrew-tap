@@ -1,26 +1,26 @@
 class Gwx < Formula
   desc "Friendly git worktree manager with automatic paths, hooks and shell integration"
   homepage "https://github.com/ktakada42/gwx"
-  version "2.5.0"
+  version "2.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ktakada42/gwx/releases/download/v2.5.0/gwx-v2.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2673ae0f3272b8831874c7bbfdd7764abad3962e0bb358142331a48b0d75f06b"
+      url "https://github.com/ktakada42/gwx/releases/download/v2.6.0/gwx-v2.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c2ca401986a0e9d3e71f2102d2df3fa72e6ab44aacc22cf8bde5debb50ce0ba3"
     else
-      url "https://github.com/ktakada42/gwx/releases/download/v2.5.0/gwx-v2.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "0547e3c59da5040a888c5e9b9b16a0f9ce4f6d92d00d895789b4f79a27949bc9"
+      url "https://github.com/ktakada42/gwx/releases/download/v2.6.0/gwx-v2.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8b80246041b06db88e20e2e9ed6b3da14e0af25df6d8923b7c0b0ed39e599d54"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ktakada42/gwx/releases/download/v2.5.0/gwx-v2.5.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c047eeab754c221f88c9027adfe89b9539219e4f4d41b3afe0542ae8a93136a1"
+      url "https://github.com/ktakada42/gwx/releases/download/v2.6.0/gwx-v2.6.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b21b7efc98471fa3dffbdcf2af0e92fdfcef30110d80bdeeb85787ceafc0dabf"
     else
-      url "https://github.com/ktakada42/gwx/releases/download/v2.5.0/gwx-v2.5.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "340abcb5e721682116d48beca625ead37dca699e1e5acfdad64363aabf7ad87a"
+      url "https://github.com/ktakada42/gwx/releases/download/v2.6.0/gwx-v2.6.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1ba74752931a3565c4b527cbb8da407e332ea975a42296d75231825ccd43ac42"
     end
   end
 
